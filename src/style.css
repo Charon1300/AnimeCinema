@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+    --color-dark-blue: oklch(21.613% 0.09471 275.052);
+
+    --font-arial: Arial, san-serif;
+
+    --breakpoint-xs: 25rem; /* 400px */
+
+    --breakpoint-xxs: 21.875rem; /* 350px */
+
+    --breakpoint-xxxs: 18.75rem; /* 300px */
+}
+
+@utility grid-cols-autofit {
+
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+
+}
+
+@utility grid-cols-autofit-mobile {
+
+    grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr));
+
+}
+
+@layer base {
+    h1, h2, h3, h4, h5, h6{
+        font-weight: 700;
+    }
+}
